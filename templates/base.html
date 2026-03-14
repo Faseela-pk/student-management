@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Student Management System</title>
+
+<style>
+
+    body{
+        margin:0;
+        font-family: Arial, Helvetica, sans-serif;
+        background:#f4f6f9;
+    }
+
+    /* Header */
+    .header{
+        background:#2c3e50;
+        color:white;
+        padding:15px;
+        display:flex;
+        justify-content:space-between;
+    }
+
+    /* Layout */
+    .container{
+        display:flex;
+    }
+
+    /* Sidebar */
+    .sidebar{
+        width:220px;
+        background:#34495e;
+        min-height:100vh;
+    }
+
+    .sidebar a{
+        display:block;
+        padding:12px;
+        color:white;
+        text-decoration:none;
+        border-bottom:1px solid #2c3e50;
+    }
+
+    .sidebar a:hover{
+        background:#1abc9c;
+    }
+
+    /* Content */
+    .content{
+        flex:1;
+        padding:20px;
+        background:white;
+    }
+
+    h2{
+        margin-top:0;
+    }
+
+    .card{
+        background:#ecf0f1;
+        padding:20px;
+        border-radius:6px;
+    }
+
+</style>
+
+
+</head>
+
+<body>
+
+<div class="header">
+    <h2>Student Management System</h2>
+    <div>
+        Welcome, {{ request.user.username }} |
+        <a href="#" style="color:white;">Logout</a>
+    </div>
+</div>
+
+<div class="container">
+
+
+<div class="sidebar">
+
+    <a href="#">Dashboard</a>
+
+    <a href="#">Students</a>
+    <a href="#">Add Student</a>
+    <a href="#">View Students</a>
+
+    <a href="#">Departments</a>
+    <a href="#">Add Department</a>
+    <a href="#">View Departments</a>
+
+    <a href="#">Staff</a>
+    <a href="#">Add Staff</a>
+    <a href="#">View Staff</a>
+
+    <a href="#">Users</a>
+    <a href="#">Add User</a>
+    <a href="#">View Users</a>
+
+</div>
+
+<div class="content">
+    {% block content %}
+    {% endblock %}
+</div>
+
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Dashboard</h2>
+<!-- <ul>
+    <li><a href="{% url 'dashboard' %}">Dashboard Home</a></li>
+</ul> -->
+
+<h2>Students</h2>
+<ul>
+    <li><a href="{% url 'add_student' %}">Add Student</a></li>
+    <li><a href="{% url 'student_list' %}">View Students</a></li>
+</ul>
+
+<h2>Departments</h2>
+<ul>
+    <li><a href="{% url 'add_department' %}">Add Department</a></li>
+    <li><a href="{% url 'department_list' %}">View Departments</a></li>
+</ul>
+
+<h2>Staff</h2>
+<ul>
+    <li><a href="{% url 'add_staff' %}">Add Staff</a></li>
+    <li><a href="{% url 'list_staff' %}">View Staff</a></li>
+</ul>
+
+<h2>Users</h2>
+<ul>
+    <li><a href="{% url 'add_user' %}">Add User</a></li>
+    <li><a href="{% url 'user_list' %}">View Users</a></li>
+</ul>
+{% endblock %}
